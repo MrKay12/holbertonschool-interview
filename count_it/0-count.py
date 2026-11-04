@@ -1,10 +1,10 @@
 #!/usr/bin/python3
-"""Module that recursively counts keywords in hot article titles of a subreddit."""
+"""Module that recursively counts keywords in hot titles of a subreddit."""
 import requests
 
 
 def print_results(counts, word_list):
-    """Print keyword counts sorted by count (desc) then alphabetically (asc)."""
+    """Print counts sorted by count (desc) then alphabetically (asc)."""
     totals = {}
     for word in counts:
         total = counts[word] * word_list.count(word)
